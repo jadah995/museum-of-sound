@@ -1,0 +1,31 @@
+#crate{width:970px;max-width:96vw;height:90vh;height:90dvh;max-height:920px;padding:0;background:#140e18;color:#ffe2a0;font:16px/1.35 Georgia,serif;border:6px double #d9954a}
+#crate[open]{display:flex;flex-direction:column}
+#crate::backdrop{background:#060513db}
+.binTop,.binEnd{padding:14px 4%;background:#28141c;border-bottom:4px ridge #b56839}
+.binTop button{float:right}
+#crate h2{font:clamp(19px,3.6vw,34px) Marquee,monospace;text-transform:uppercase;margin:9px 0 0}
+#crate p{margin:4px 0 10px}
+#crate input,#crate select{font:16px Georgia;color:#27131c;background:#ffe7b5;padding:8px;border:0;width:64%}
+#crate select{width:33%}
+#sleeves{overflow:auto;overscroll-behavior:contain;display:grid;grid-template-columns:repeat(auto-fill,minmax(126px,1fr));align-content:start;gap:22px 14px;padding:18px 4%;flex:1;background:repeating-linear-gradient(#301522 0 3px,#2b141e 3px 7px)}
+#sleeves.empty:before{content:'No records found. Try another bin.';grid-column:1/-1}
+#sleeves button{position:relative;text-align:left;align-self:start;min-width:0;overflow-wrap:anywhere}
+#sleeves canvas{display:block;width:100%;image-rendering:pixelated;box-shadow:0 4px #100812,0 7px #ae6235,0 10px #582726;margin-bottom:15px}
+#sleeves button:is(:hover,:focus-visible,[aria-pressed=true]) canvas{outline:3px solid #ffda87;transform:translateY(-3px)}
+#sleeves [aria-pressed=true]:before{content:attr(data-number);position:absolute;z-index:1;top:0;right:3px;background:#a61b29;border:2px solid #ffda87;padding:4px 8px;font:bold 18px monospace}
+#sleeves span{display:block;color:#efd8c1;font-size:14px}
+#crate button:disabled{opacity:.52;cursor:default}
+.binEnd{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:4px ridge #b56839}
+#keep{white-space:nowrap;font-size:15px;margin:0}
+#stack button{background:#60242a;padding:4px 7px;margin:2px;font-size:14px}
+@media(max-width:560px){
+#sleeves{grid-template-columns:repeat(3,1fr);gap:15px 10px;font-size:14px}
+#crate small{font-size:11px}
+.binTop,.binEnd{padding:9px 3%}
+#keep{padding:10px 6px;font-size:12px}
+#stack{max-height:95px;overflow:auto}
+.mix{display:grid;grid-template-columns:repeat(3,1fr)}
+}
+
+#sleeves em{display:block;font:12px monospace;color:#ffbd70;margin-top:4px}
+#crate .binTop small{font-size:clamp(9px,2.4vw,14px)}

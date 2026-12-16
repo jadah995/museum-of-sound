@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Side B Music Quiz — Museum of Sound, St. Louis</title>
+<meta name="description" content="Spend a night in St. Louis. Explore three pixel galleries, take a nine-question music quiz and flip a record to discover a song outside your taste.">
+<link rel="stylesheet" href="gallery.css?v=hall3"><script defer src="hall-art.js"></script><link rel="preload" as="image" href="listener-plaque.svg"><script defer src="lobby.js?v=fresh2"></script><script defer src="gallery.js?v=book2"></script><script defer src="effects.js"></script><script defer src="sound.js?v=studio14"></script><script defer src="quiz.js?v=book2"></script><link rel="stylesheet" href="walk.css?v=visits"><script defer src="exhibits.js"></script><script defer src="guides.js"></script><script defer src="albums.js?v=visits"></script><script defer src="room-art.js"></script><script defer src="museum.js?v=fresh2"></script><link rel="stylesheet" href="listener.css?v=fresh2"><script defer src="listener.js?v=fresh2"></script><script defer src="studio.js?v=tasks1"></script><script defer src="clips.js?v=82"></script><script defer src="catalog.js?v=hall3"></script><link rel="stylesheet" href="lounge.css?v=full1672"><link rel="stylesheet" href="bins.css?v=82"><link rel="stylesheet" href="studio.css?v=tasks1"><link rel="stylesheet" href="book.css?v=5"><script defer src="book.js?v=5"></script></head>
+<body><header hidden><button onclick="show(0)" class="mark"><i></i>Museum of Sound</button><button id="changeLook" onclick="editListener()">Edit listener</button><button onclick="document.querySelector('dialog').showModal()">Exhibition guide　＋</button></header>
+<main tabindex="-1"><div class="opening" role="status">Opening the museum…</div></main>
+<dialog><form method="dialog"><button>Close　×</button></form><small>Visitor guide　 /　 St. Louis</small><h2>Side B</h2>
+<p>What would make you stay for a song you’d usually skip?</p>
+<ol><li>Walk with WASD or arrows. Press E by an exhibit or character. You can also tap them directly.</li><li>Tap all three objects and complete their tasks to unlock the next room. Checklist buttons only highlight their locations. Confirm lounge picks at the Gold Room record bin. Follow the glowing diamonds. Tap four beats at the mirror ball, play the tape and switch a part, then play a key on June’s piano.</li><li>Get your song on Side A. Flip for your opposite on Side B.</li></ol>
+<p>We compare your choices with hand-scored songs on energy, brightness, beat and layers. Pick three albums from the bins. Side A blends those sounds with your answers. Both sides skip songs on those records. Side B explores a contrasting sound in another genre.</p>
+<small>Digital exhibition · Generated pixel scenery · Original synthesized loops · Catalog via Apple</small></dialog><dialog id="crate" aria-labelledby="crateTitle">
+<div class="binTop"><button onclick="get('crate').close()">Close ×</button><small>314 Jazz Lounge / <span id="binCount"></span></small>
+<h2 id="crateTitle">Pick three albums</h2>
+<p>We’ll find a similar song outside your three records.</p>
+<input id="dig" type="search" placeholder="Find an artist or album" aria-label="Find an artist or album" oninput="filterBins()">
+<select id="section" aria-label="Browse by genre" onchange="filterBins()"></select></div>
+<div id="sleeves"></div>
+<div class="binEnd"><div id="stack" aria-live="polite"></div><button class="action" id="keep" onclick="keepAlbums()">Keep picks</button></div>
+</dialog></body></html>

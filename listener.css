@@ -1,0 +1,202 @@
+header[hidden],.field[hidden]{display:none}
+#floor #visitor,.stage #visitor{width:12%;pointer-events:none}
+#floor #visitor{z-index:2}
+#floor .keeper{z-index:1}
+article.fitting:not(.lobby){
+ background:#080e1c;display:grid;grid-template-columns: minmax(0,1fr) minmax(410px,1fr);gap:clamp(28px,6vw,120px);align-items:center;
+ padding:4vh 6vw;min-height:100svh;border:0;max-width:1550px;margin:auto
+}
+.mirror{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;min-height:80svh;
+ background:linear-gradient(#110e22ad,#1b100326 65%,#100e1aea),var(--hall-art) center/cover;outline:6px double #cb9349;box-shadow:inset 0 0 0 5px #1a0c10}
+.mirror:before{content:'';position:absolute;inset:14% 18% 13%;background:#061523e8;border:8px ridge #d08836;box-shadow:0 0 0 5px #321a24;z-index:-1}
+.mirror small{position:absolute;background:#110e1e;padding:7px 12px;outline:2px solid #c58738}
+.mirror small{top:5%}
+#portrait{display:block;width:min(58%,42vh);image-rendering:pixelated}
+#portrait.left{transform:scaleX(-1)}
+.fitting h1{position:static;transform:none;white-space:normal;font-size:clamp(29px,3.4vw,58px);line-height:1.16;margin:0 0 24px;text-shadow:3px 4px #862b16}
+.field,.confirm{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.field{border-top:1px solid #30404a;min-height:60px}
+.field label{font-size:14px;color:#ffc565}
+.field div{display:flex;align-items:center;justify-content:space-between;gap:clamp(5px,.7vw,12px)}
+.field button{min-height:36px;color:#85dacf;min-width:28px}
+.field button[aria-pressed]{background:var(--color);min-width:0;width:clamp(20px,2vw,32px);min-height:0;aspect-ratio:1;box-shadow:inset 0 -4px #0003}
+.field button[aria-pressed=true]{outline:2px solid #ffeaa6;outline-offset:2px}
+.field output{font:16px 'Courier New',monospace;text-transform:none;letter-spacing:0;min-width:110px;text-align:center}
+#row-device{flex-wrap:wrap;padding:14px 0}
+#row-device div{width:100%;background:#102933;padding:0 8px}
+#row-device output{color:#fff2d5;font:bold 19px 'Courier New',monospace}
+.confirm{margin:14px 0;font-size:16px}
+@media(max-width:850px){
+article.fitting:not(.lobby){display:flex;padding:14px 5vw;gap:18px;justify-content:flex-start}
+.fitting section{width:100%}
+.mirror{position:sticky;top:0;z-index:5;width:100%;min-height:0;height:clamp(138px,25svh,235px);flex-shrink:0}
+.mirror:before{inset:3% 32%}
+#portrait{width:auto;height:88%}
+.mirror small{display:none}
+.fitting h1{font-size:clamp(17px,4.55vw,26px);margin:4px 0 10px}
+.field{min-height:44px}.field label{font-size:11px}.field div{gap:6px}
+.field button[aria-pressed]{width:clamp(17px,5vw,29px)}
+.field output{font-size:15px;min-width:68px}
+#row-device output{font-size:16px}
+.confirm .action{font-size:12px;padding:12px}
+header{gap:4px}header button,.mark{font-size:10px}.mark i{display:none}
+}
+#row-device .notice{font:15px/1.38 'Courier New',monospace;color:#ffefce;max-width:none;margin:0}
+#row-device{padding:10px 0}
+.audition{display:flex;align-items:center;gap:14px;justify-content:space-between;font-size:14px;line-height:1.4;color:#9de2d6}
+#audition{flex:none;padding:8px 10px;color:#ffda83;border:1px solid #b78340}
+#audition:hover,#audition:focus-visible{background:#503020}
+@media(max-height:850px) and (min-width:851px){.field{min-height:45px}.fitting h1{font-size:34px;margin-bottom:14px}}
+@media(max-width:400px){.audition{flex-wrap:wrap;gap:6px}#row-device .notice{font-size:14px}}
+article.intro:not(.lobby){
+ min-height:100vh;min-height:100svh;position:relative;display:flex;flex-direction:column;
+ justify-content:flex-start;align-items:center;text-align:center;border:0;
+ padding:clamp(20px,5svh,64px) 12px 5svh;
+ background:linear-gradient(#050912eb 0%,#050912cf 30%,transparent 47%,transparent 54%,#070816db 76%,#070816 100%),var(--hall-art) center center/cover;
+}
+.intro .billing{color:#ffdb83;font:clamp(11px,1.4vw,19px) Marquee,monospace;text-transform:uppercase;letter-spacing:.08em}
+.intro h1{position:static;transform:none;line-height:1.1;font-size:min(20vw,17svh);margin:1.6svh 0 0;text-shadow:0 5px #c84016,0 10px #47121c,4px 14px #090d1c}
+.invitation{margin-top:auto;text-shadow:2px 2px #050817}
+.invitation p{margin:0 auto 22px;font:clamp(16px,2.35svh,22px)/1.45 'Courier New',monospace;color:#fff5da}
+.invitation .action:focus-visible{outline:3px solid #fff6c2;outline-offset:6px}
+.intro .billing,.invitation p{text-wrap:balance}
+
+.intro .invitation .action{
+ display:inline-grid;place-items:center;width:min(88vw,380px);aspect-ratio:63/17;
+ padding:0;border:0;box-shadow:none;text-shadow:none;
+ background:transparent url(listener-plaque.svg) center/100% 100% no-repeat;
+ color:#281d21;font:clamp(12px,5vw,21px)/1 Marquee,monospace;
+ text-transform:uppercase;letter-spacing:0;white-space:nowrap;
+ filter:drop-shadow(0 4px 0 #0d0719);transition:filter .15s,transform .15s
+}
+.intro .invitation .action:is(:hover,:focus-visible,:active){background-image:url(listener-plaque-red.svg);color:#fff3cf;transform:translateY(-2px)}
+.intro .invitation .action:active{transform:translateY(2px);filter:none}
+
+article.intro:not(.lobby){
+ isolation:isolate;overflow:hidden;background:#050816;min-height:max(100svh,690px);
+ padding:0 12px max(18px,3svh)
+}
+.theater{
+ position:absolute;z-index:-2;top:-15%;left:50%;height:100%;aspect-ratio:1672/941;
+ transform:translateX(-50%);background:var(--hall-art) center/100% 100%;pointer-events:none
+}
+/* The LP in the original hall artwork is centered at (836,433). */
+.wall-record{
+ position:absolute;left:50%;top:46.0149%;width:16.6268%;aspect-ratio:1;
+ background:var(--hall-art) 50% 44.344% / 601.439% auto no-repeat;
+ clip-path:circle(49.8%);transform:translate(-50%,-50%);
+ animation:turn-wall-record 7s linear infinite
+}
+@keyframes turn-wall-record{to{transform:translate(-50%,-50%) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.wall-record{animation:none}}
+.intro:before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background:linear-gradient(#050819df,transparent 16%,transparent 45%,#0508169c 56%,#050816e6 79%,#050816 85%)}
+.intro .billing{position:absolute;top:5%;color:#ffe886;text-shadow:2px 2px #230e19}
+.intro h1{font-size:min(18vw,12svh);line-height:1;margin:max(48svh,331px) 0 0}
+.intro .motto{margin:20px auto 0;text-shadow:1px 2px #090714;font-size:clamp(16px,2.4svh,24px);text-wrap:balance}
+.intro .invitation .intro-note{font-size:clamp(14px,1.9svh,18px);line-height:1.4;margin:22px auto 12px;max-width:49ch;text-wrap:balance;color:#ffe5b9}
+.intro .invitation .action{width:min(88vw,355px);font-size:min(5vw,20px)}
+@media(min-aspect-ratio:16/9){.theater{mask-image:linear-gradient(90deg,transparent,#000 8% 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8% 92%,transparent)}}
+
+.fitting .shuffle{
+ display:flex;align-items:center;justify-content:center;gap:12px;width:100%;
+ min-height:46px;margin:0 0 14px;background:#ffda87;color:#221627;
+ font:17px Marquee,monospace;text-transform:uppercase;
+ box-shadow:inset 0 3px #fff0b9,inset 0 -4px #bf7134
+}
+.shuffle span{font:bold 25px monospace}
+.fitting .shuffle:is(:hover,:focus-visible){background:#ba1925;color:#fff3cf;text-decoration:none;box-shadow:inset 0 3px #ff7041,inset 0 -4px #6e0b24}
+.fitting .shuffle:active{transform:translateY(2px)}
+.fitting .booth{width:100%;min-width:0}
+.booth .mirror{min-height:0;height:clamp(350px,60svh,680px)}
+.booth #portrait{max-height:68%;object-fit:contain}
+.cast{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:18px}
+.cast button{background:#1b1926;color:#ffdf96;border:2px solid #895030;padding:5px 0 9px;font:clamp(11px,1.2vw,16px) Marquee,monospace;text-transform:uppercase}
+.cast canvas{display:block;width:min(90%,9svh,85px);margin:0 auto 4px;image-rendering:pixelated}
+.cast button[aria-pressed=true]{background:#5c1c26;border-color:#ffd481;box-shadow:inset 0 -4px #b64626}
+.cast button:is(:hover,:focus-visible){background:#ac2024;color:#fff4cf;text-decoration:none}
+@media(max-width:850px){
+ .booth .mirror{height:clamp(126px,21svh,205px);position:relative}
+ .booth #portrait{max-height:91%}
+ .cast{margin-top:10px}
+ .cast canvas{width:min(64%,55px)}
+ .fitting .booth{display:contents}
+ .booth .mirror{position:sticky;top:0}
+ .cast{width:100%;margin:0}
+}
+@media(max-width:400px){
+ .field div{gap:4px}
+ .field button[aria-pressed]{width:4.7vw}
+ .field label{font-size:10px}
+}
+.cast{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.cast button{font-size:clamp(9px,.94vw,14px);overflow-wrap:anywhere}
+#castName{font:15px/1.4 'Courier New',monospace;color:#ffd78a;margin:0 0 14px}
+.fitting h1{margin-bottom:10px}
+@media(max-width:850px){.cast button{font-size:clamp(8px,2vw,14px)}}
+
+/* The two 64px speaker cones share the hall's coordinate system. */
+.woofer{
+ position:absolute;top:63.9745%;width:3.82775%;aspect-ratio:1;
+ transform:translate(-50%,-50%);pointer-events:none
+}
+.left-cone{left:36.60287%;--cone-x:36.06965%}
+.right-cone{left:63.39713%;--cone-x:63.93035%}
+.woofer::before,.woofer::after{
+ content:"";position:absolute;inset:0;border-radius:50%
+}
+.woofer::before{
+ background:var(--hall-art) var(--cone-x) 64.9943% / 2612.5% auto no-repeat;
+ image-rendering:pixelated;animation:cone-kick 1.25s linear infinite
+}
+.woofer::after{
+ box-shadow:0 0 0 1px #ffdc74,0 0 6px #ff8b21,inset 0 0 3px #ffa737;
+ animation:bass-wave 1.25s linear infinite
+}
+@keyframes cone-kick{
+ 0%,50%,100%{transform:scale(1)}
+ 6%,56%{transform:scale(1.24);filter:brightness(1.55)}
+ 13%,63%{transform:scale(.97)}
+ 19%,69%{transform:scale(1.08)}
+ 28%,78%{transform:scale(1)}
+}
+@keyframes bass-wave{
+ 0%,50%,100%{opacity:0;transform:scale(1)}
+ 6%,56%{opacity:.8;transform:scale(1.24)}
+ 39%,89%{opacity:0;transform:scale(2.15)}
+}
+@media(prefers-reduced-motion:reduce){.woofer{display:none}}
+/* Rotate in the vinyl's plane before applying the shallow viewing angle. */
+.mini-deck{position:absolute;left:39.473684%;top:59.51116%;width:20.933014%;pointer-events:none}
+.platter{transform-origin:0 0;animation:vinyl-spin 1.8s linear infinite}
+.needle{transform-origin:265px 33px;animation:needle-hop .625s ease-out infinite}
+@keyframes vinyl-spin{to{transform:rotate(360deg)}}
+@keyframes needle-hop{
+ 0%,44%,100%{transform:rotate(0)}
+ 12%{transform:rotate(4deg)}
+ 26%{transform:rotate(.3deg)}
+ 34%{transform:rotate(1deg)}
+}
+@media(prefers-reduced-motion:reduce){.mini-deck{display:none}}
+.hall-details{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;pointer-events:none}
+.opening{min-height:100svh;background:#050816;color:#ffda87;display:grid;place-items:center;font:16px Marquee,monospace;text-transform:uppercase}
+@media(max-height:740px){
+ article.intro:not(.lobby){min-height:100svh;padding-bottom:10px}
+ .intro h1{margin-top:max(47svh,184px);font-size:min(17vw,11svh)}
+ .intro .motto{margin-top:7px;font-size:clamp(13px,2.4svh,17px)}
+ .intro .invitation .intro-note{font-size:clamp(12px,2.4svh,15px);line-height:1.25;margin:9px auto 6px}
+ .intro .invitation .action{width:min(88vw,54svh,315px);font-size:min(4.6vw,3.2svh,18px)}
+ .intro .billing{font-size:clamp(10px,2.5svh,15px)}
+}
+@media(min-width:851px){
+ .booth .mirror{height:clamp(285px,51svh,650px)}
+ .cast canvas{width:min(86%,8svh,80px)}
+}
+@media(max-width:850px){
+ .cast button{padding:3px 0 6px}
+ .cast canvas{width:min(75%,7svh,64px)}
+}
+.repeat-options{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px;margin-bottom:14px;font:14px monospace;color:#ffdf96}
+.repeat-options button{border:1px solid #bd8740;padding:8px}
+.repeat-options label{font:inherit;text-transform:none;cursor:pointer}
+.repeat-options input{vertical-align:middle;width:18px;height:18px}

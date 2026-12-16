@@ -1,0 +1,47 @@
+#guest{position:fixed;inset:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;padding:0;border:0;background:#24100e;color:#ffe6aa;overflow:auto;font:17px Georgia,serif}
+#guest .desk{min-height:100%;box-sizing:border-box;background:linear-gradient(transparent 72%,#230c07 96%),url(desk.png) top center/100% 100% no-repeat;padding-bottom:22px}
+#guest .head,#guest .controls{display:flex;align-items:center;justify-content:space-between;background:#071221;color:#ffd07d;padding:12px 4%;border-bottom:3px double #d48938;font:clamp(12px,1.6vw,22px) Marquee,monospace;text-transform:uppercase}
+#guest button{font:inherit;color:inherit;cursor:pointer;background:none;padding:5px;border:0}
+#guest button:hover{color:#ff7056}
+#guest .spread{width:84%;margin:10vh auto 2vh;display:grid;grid-template-columns:1fr 1fr;color:#481810;box-shadow:0 9px #693216,0 17px #431110,0 23px 22px #120505;border:6px ridge #85411e;animation:leaf .32s ease-out}
+#guest section{padding:5% 8%;background:radial-gradient(ellipse,#ffedca 15%,#f9d9a6 77%,#cc935f);box-shadow:inset -14px 0 20px #77360e55;outline:3px double #995e36;outline-offset:-12px;text-align:center;min-width:0}
+#guest section+section{box-shadow:inset 14px 0 20px #77360e66;border-left:2px solid #84532e}
+#guest h2{font:italic bold clamp(24px,3vw,52px)/1 Georgia;color:#571615;margin:8px auto 4%;text-transform:none;letter-spacing:0}
+#guest small,#guest h3{display:block;font:bold clamp(12px,1.1vw,20px) monospace;text-transform:uppercase;letter-spacing:1px;color:#67251a;margin:8px 0}
+#guest .identity,#guest .song{display:flex;align-items:center;gap:6%;text-align:left;border-top:1px solid #884520;padding:4% 0;font-size:clamp(14px,1.35vw,25px)}
+#guest .identity{border-bottom:1px solid #884520}
+#guest canvas{width:31%;background:#193332;border:5px ridge #b27039;image-rendering:pixelated}
+#guest b,#guest .song strong{display:block;font:bold clamp(20px,2vw,38px)/1.05 Georgia;overflow-wrap:anywhere}
+#guest .picks{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;font-size:clamp(13px,1.2vw,24px);overflow-wrap:anywhere}
+#guest img{width:100%;display:block;border:2px solid #53251b;margin-bottom:6px;image-rendering:pixelated}
+#guest i{width:30%;flex:none;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#171111 2%,var(--label,#ad2421) 3% 23%,transparent 24%),repeating-radial-gradient(#18121c88 0 2px,#050408bb 3px 4px),repeating-conic-gradient(#080610,#836979 45deg,#09060d 90deg);box-shadow:0 3px 3px #65382066}
+#guest .song+.song i{--label:#19625d}
+#guest .playing i{animation:rotateBook 2s linear infinite}
+#guest .song button,#guest .song a{display:block;border:2px solid;margin-top:7px;padding:4px 10px;font:bold 14px monospace;color:#591318}
+#guest .song button:hover{background:#591318;color:#ffedca}
+#guest .stamp{display:inline-block;border:4px double;padding:6px 14px;transform:rotate(-4deg);font:bold clamp(13px,1.4vw,25px) monospace;text-transform:uppercase;margin:8px}
+#guest .controls{background:#210e09;border:none;padding:12px 10%;gap:6px}
+#guest .controls button,#guest #sign button{background:#091426;border:3px double #ffcb6c;padding:10px 2%}
+#guest .controls button:nth-child(2){background:#ffcb65;color:#431012}
+#guest .controls button:hover{background:#922328;color:white}
+#guest #sign{text-align:center;background:#210e09;padding:0 10px}
+#guest form{float:none}
+#guest input{font:16px monospace;padding:8px;width:135px;background:#fff2d0;color:#411}
+@keyframes leaf{from{transform:perspective(1000px) rotateY(-9deg);opacity:.6}}
+@keyframes rotateBook{to{transform:rotate(360deg)}}
+@media(max-width:740px){
+ #guest .desk{background-size:100% 400px;background-repeat:no-repeat;background-color:#29100b}
+ #guest .spread{grid-template-columns:1fr;width:94%;margin-top:48px}
+ #guest section{padding:24px 9%}
+ #guest .controls{padding:10px 2%;position:sticky;bottom:0;font-size:12px}
+ #guest .song i,#guest canvas{width:23%}
+}
+@media(prefers-reduced-motion:reduce){#guest .spread,#guest .playing i{animation:none}}
+#guest .desk{background:linear-gradient(transparent 0 12vh,#351409 21vh),url(desk.png) center top/100% 115vh no-repeat}
+@media(max-width:740px){#guest .desk{background:linear-gradient(transparent 64px,#351409 106px),url(desk.png) center top/auto 540px no-repeat}}
+.result form.signature{float:none;display:grid;gap:9px;justify-items:start;text-align:left;margin-top:16px}
+.signature label{font:16px Marquee,monospace;color:#ffda87}
+.signature input{display:block;box-sizing:border-box;margin-top:7px;width:min(100%,300px);padding:11px;background:#ffebbf;color:#37161b;border:4px ridge #bf803f;font:18px monospace}
+.result .signature small{font:14px/1.4 monospace;color:#ffe8bd;text-transform:none}
+#guest .identity>div{min-width:0}
+#guest .spread h2{text-shadow:none}
